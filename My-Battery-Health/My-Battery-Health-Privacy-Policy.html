@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Privacy Policy for My Battery Health.">
+<meta name="color-scheme" content="light dark">
+<title>Privacy Policy | My Battery Health</title>
+<style>
+:root {
+    color-scheme: light dark;
+    --bg: #f2f6f7; --surface: #fff; --text: #172b31;
+    --muted: #4b6269; --border: #dce6e8; --accent: #006e61;
+    --tint: #e8f6f1; --shadow: 0 12px 40px rgba(20,54,60,.06);
+    --hero: #102f38; --hero-end: #115b51; --hero-text: #f2fffc;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #10191d; --surface: #17242a; --text: #e5f0f1;
+        --muted: #a7bfc3; --border: #30434a; --accent: #6ee7c6;
+        --tint: #203d38; --shadow: none;
+    }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-size: 16px; line-height: 1.75; overflow-wrap: anywhere;
+}
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.topbar { padding: 23px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 650; }
+.brand-icon { width: 35px; height: 35px; display: grid; place-items: center; border-radius: 10px; color: var(--accent); background: var(--tint); }
+.brand-icon svg { width: 23px; height: 23px; }
+.top-label { color: var(--muted); font-size: 12px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; }
+.hero {
+    position: relative; isolation: isolate; overflow: hidden;
+    display: grid; grid-template-columns: minmax(0,1fr) 240px; align-items: center;
+    gap: 36px; border-radius: 25px; padding: 48px 46px;
+    color: var(--hero-text);
+    background: radial-gradient(ellipse at 87% 15%, #218b73 0%, transparent 58%),
+                linear-gradient(120deg, var(--hero), var(--hero-end));
+    box-shadow: var(--shadow);
+}
+.hero:after {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px);
+    background-size: 32px 32px; mask-image: linear-gradient(90deg,transparent,black);
+}
+.eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: #b7f4df; }
+h1 { margin: 12px 0; font-size: clamp(38px, 5vw, 60px); font-weight: 700; letter-spacing: -.045em; line-height: 1.08; }
+.hero p { max-width: 530px; margin: 14px 0 0; color: #d3ebe6; font-size: 16px; }
+.hero-art { width: 100%; max-width: 240px; justify-self: center; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.badge { display: inline-flex; align-items: center; gap: 7px; color: #edfff8; background: #ffffff12; border: 1px solid #ffffff30; border-radius: 7px; padding: 5px 11px; font-size: 12px; font-weight: 600; }
+.badge svg { width: 15px; height: 15px; }
+.summary { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin: 20px 0 38px; }
+.summary article { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px; box-shadow: var(--shadow); }
+.summary .icon { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; background: var(--tint); color: var(--accent); margin-bottom: 10px; }
+.summary svg { width: 20px; height: 20px; }
+.summary h2 { font-size: 16px; margin: 0 0 4px; line-height: 1.4; font-weight: 700; }
+.summary p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.layout { display: grid; grid-template-columns: 252px minmax(0,1fr); gap: 28px; align-items: start; }
+aside { position: sticky; top: 24px; padding: 20px 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.nav-title { margin: 0 8px 12px; color: var(--muted); font-size: 12px; text-transform: uppercase; font-weight: 700; letter-spacing: .12em; }
+nav a { display: flex; gap: 9px; padding: 8px; border-radius: 7px; color: var(--text); text-decoration: none; font-size: 13px; line-height: 1.4; }
+nav a span { color: var(--accent); font-variant-numeric: tabular-nums; font-size: 11px; font-weight: 700; padding-top: 2px; }
+nav a:hover, nav a:focus-visible { background: var(--tint); }
+.policy { min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 10px 38px; box-shadow: var(--shadow); }
+.policy section { padding: 28px 0; border-bottom: 1px solid var(--border); scroll-margin-top: 8px; }
+.policy section:last-child { border-bottom: 0; }
+.policy h2 { display: flex; align-items: flex-start; gap: 12px; font-size: 23px; font-weight: 680; line-height: 1.4; letter-spacing: -.02em; margin: 0 0 17px; }
+.section-number { flex: 0 0 auto; display: inline-grid; place-items: center; color: var(--accent); background: var(--tint); border-radius: 8px; width: 35px; height: 35px; font-size: 13px; font-weight: 750; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.policy p { margin: 12px 0; }
+.policy ul { margin: 14px 0; padding-left: 24px; }
+.policy li { padding: 3px 0 3px 3px; }
+.policy li::marker { color: var(--accent); }
+.contact { padding: 20px 24px; margin: 20px 0; background: var(--tint); border: 1px solid var(--border); border-radius: 12px; }
+.contact p { margin: 5px 0; }
+.acknowledgement { color: var(--muted); font-size: 14px; }
+footer { margin: 32px 0 0; padding: 22px 0 35px; border-top: 1px solid var(--border); color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 850px) {
+    .layout { grid-template-columns: 1fr; gap: 16px; }
+    aside { position: static; }
+    nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .hero { grid-template-columns: minmax(0,1fr) 160px; padding: 36px; gap: 16px; }
+}
+@media (max-width: 560px) {
+    .wrap { width: calc(100% - 28px); }
+    .topbar { padding: 16px 0; }
+    .top-label { font-size: 10px; letter-spacing: .04em; }
+    .brand { font-size: 13px; }
+    .hero { grid-template-columns: 1fr; padding: 28px 23px; border-radius: 18px; }
+    .hero-art { display: none; }
+    .summary { grid-template-columns: 1fr; gap: 8px; margin-bottom: 24px; }
+    .summary article { display: grid; grid-template-columns: 36px 1fr; column-gap: 12px; padding: 15px; }
+    .summary .icon { grid-row: span 2; margin: 0; }
+    .summary h2 { align-self: end; }
+    nav { grid-template-columns: 1fr; }
+    .policy { padding: 3px 20px; }
+    .policy h2 { font-size: 20px; }
+    .contact { padding: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+    :root { color-scheme: light; --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --border: #ddd; --accent: #000; --tint: #fff; }
+    .wrap { width: 100%; }
+    .topbar, aside, .summary, .hero-art, .badges, footer a { display: none; }
+    .hero { display: block; color: #000; background: none; box-shadow: none; padding: 0; }
+    .hero:after { display: none; }
+    .hero p, .eyebrow { color: #444; }
+    .layout { display: block; }
+    .policy { padding: 0; border: 0; box-shadow: none; }
+    .policy h2 { break-after: avoid; }
+}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+    <div class="topbar">
+        <div class="brand"><span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="17" height="12" rx="2"/><path d="M22 10v4M12 8l-3 5h4l-2 3"/></svg></span>My Battery Health</div>
+        <span class="top-label">Privacy &amp; transparency</span>
+    </div>
+    <header class="hero">
+        <div>
+            <div class="eyebrow">My Battery Health / Windows</div>
+            <h1>Privacy Policy</h1>
+            <p>Understand how My Battery Health accesses and uses your device's battery information.</p>
+            <div class="badges">
+                <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Local processing</span>
+                <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>No user account</span>
+                <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>No advertising trackers</span>
+            </div>
+        </div>
+        <svg class="hero-art" viewBox="0 0 240 200" fill="none" aria-hidden="true">
+<circle cx="120" cy="100" r="88" stroke="#bafce0" stroke-opacity=".15"/>
+<circle cx="120" cy="100" r="71" stroke="#bafce0" stroke-opacity=".25" stroke-dasharray="3 7"/>
+<rect x="45" y="56" width="150" height="88" rx="19" fill="#ffffff" fill-opacity=".08" stroke="#d7ffec" stroke-width="2"/>
+<path d="M195 86h8a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6h-8" stroke="#d7ffec" stroke-width="2"/>
+<rect x="55" y="66" width="130" height="68" rx="12" fill="#87f6ce" fill-opacity=".10"/>
+<path d="m112 71-22 34h27l-8 25 39-41h-29l8-18z" fill="#a5ffdb"/>
+<circle cx="174" cy="143" r="29" fill="#113c39" stroke="#9cf4d1" stroke-width="2"/>
+<path d="m174 127-13 5v9c0 8 8 14 13 16 5-2 13-8 13-16v-9z" fill="#b0fbe0" fill-opacity=".13" stroke="#b0fbe0" stroke-width="1.7"/>
+<path d="m168 142 4 4 8-9" stroke="#b0fbe0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+    </header>
+    <section class="summary" aria-label="Privacy at a glance">
+        <article><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></span><h2>On-device processing</h2><p>Battery information is processed locally on your Windows device.</p></article>
+        <article><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v5c0 5 4 8 8 10 4-2 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h2>No personal data collection</h2><p>The app does not collect or transmit your personal information to external servers.</p></article>
+        <article><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2M4 4l16 16"/></svg></span><h2>No account required</h2><p>Use the application without registering a user account.</p></article>
+    </section>
+    <div class="layout">
+        <aside>
+            <p class="nav-title">On this page</p>
+            <nav aria-label="Privacy policy sections">
+                <a href="#introduction"><span>01</span>Introduction</a>
+<a href="#information-we-access"><span>02</span>Information We Access</a>
+<a href="#how-we-use-information"><span>03</span>How We Use Your Information</a>
+<a href="#data-collection-sharing"><span>04</span>Data Collection and Sharing</a>
+<a href="#storage-security"><span>05</span>Data Storage and Security</a>
+<a href="#third-party-services"><span>06</span>Third-Party Services</a>
+<a href="#childrens-privacy"><span>07</span>Children&#x27;s Privacy</a>
+<a href="#privacy-rights"><span>08</span>Your Privacy Rights</a>
+<a href="#policy-changes"><span>09</span>Changes to This Privacy Policy</a>
+<a href="#contact"><span>10</span>Contact Information</a>
+            </nav>
+        </aside>
+        <main class="policy" aria-label="Full privacy policy">
+            <section id="introduction">
+<h2><span aria-hidden="true" class="section-number">01</span><span class="sr-only">1. </span>Introduction</h2>
+<p>
+                My Battery Health is a Windows application designed to help
+                users monitor and understand the health and condition of
+                their device's battery.
+            </p>
+<p>
+                Your privacy is important to us. This Privacy Policy explains
+                what information the application accesses, how it is used,
+                how it is stored, and how your privacy is protected.
+            </p>
+<p>
+                The application is designed to operate locally offline on
+                your Windows device. We do not collect or transmit your
+                personal information to external servers.
+            </p>
+</section><section id="information-we-access">
+<h2><span aria-hidden="true" class="section-number">02</span><span class="sr-only">2. </span>Information We Access</h2>
+<p>
+                To provide battery monitoring and health assessment
+                functionality, the application may access technical
+                information about your device's battery, including:
+            </p>
+<ul>
+<li>Battery design capacity.</li>
+<li>Current full charge capacity.</li>
+<li>Current battery charge level.</li>
+<li>Battery charging and discharging status.</li>
+<li>Battery cycle count, where available.</li>
+<li>Battery health and wear estimates.</li>
+<li>Battery and CPU/GPU temperatures.</li>
+<li>
+                    Other battery-related technical information
+                    provided by Windows.
+                </li>
+</ul>
+<p>
+                This information is accessed exclusively to calculate
+                and display battery health measurements and related
+                statistics.
+            </p>
+</section><section id="how-we-use-information">
+<h2><span aria-hidden="true" class="section-number">03</span><span class="sr-only">3. </span>How We Use Your Information</h2>
+<p>
+                The technical information accessed by the application
+                is used solely to:
+            </p>
+<ul>
+<li>Calculate and display battery health.</li>
+<li>Estimate battery degradation and capacity loss.</li>
+<li>Present battery statistics and measurements.</li>
+<li>
+                    Provide the application's core monitoring
+                    functionality.
+                </li>
+</ul>
+<p>
+                We do not use this information for advertising,
+                profiling, marketing, or tracking users.
+            </p>
+</section><section id="data-collection-sharing">
+<h2><span aria-hidden="true" class="section-number">04</span><span class="sr-only">4. </span>Data Collection and Sharing</h2>
+<p>
+                My Battery Health does not collect, upload, sell, rent,
+                or share users' personal information with third parties.
+            </p>
+<p>
+                Battery information is processed locally on your computer
+                and is not transmitted to external servers, it is
+                completely offline.
+            </p>
+<p>
+                We do not operate a user database or require users to
+                create an account to use the application.
+            </p>
+</section><section id="storage-security">
+<h2><span aria-hidden="true" class="section-number">05</span><span class="sr-only">5. </span>Data Storage and Security</h2>
+<p>
+                The application processes battery information locally
+                on your Windows device.
+            </p>
+<p>
+                We do not maintain external databases containing
+                users' battery information or personal details.
+            </p>
+<p>
+                Any information saved by the application remains
+                on the user's device and is subject to the user's control.
+            </p>
+</section><section id="third-party-services">
+<h2><span aria-hidden="true" class="section-number">06</span><span class="sr-only">6. </span>Third-Party Services</h2>
+<p>
+                The application does not integrate third-party advertising
+                networks, analytics platforms, or tracking services.
+            </p>
+<p>
+                Microsoft Store may independently process information
+                associated with downloading, purchasing, licensing,
+                or updating applications. Such processing is governed
+                by Microsoft's own privacy policies and practices.
+            </p>
+</section><section id="childrens-privacy">
+<h2><span aria-hidden="true" class="section-number">07</span><span class="sr-only">7. </span>Children's Privacy</h2>
+<p>
+                The application is not specifically directed towards
+                children under the age of 16.
+            </p>
+<p>
+                We do not knowingly collect personal information
+                from children.
+            </p>
+</section><section id="privacy-rights">
+<h2><span aria-hidden="true" class="section-number">08</span><span class="sr-only">8. </span>Your Privacy Rights</h2>
+<p>
+                Under applicable data protection legislation, including
+                the General Data Protection Regulation (GDPR),
+                individuals may have rights concerning their personal
+                information, including:
+            </p>
+<ul>
+<li>The right to access personal information.</li>
+<li>The right to request correction or deletion.</li>
+<li>
+                    The right to restrict or object to certain
+                    processing.
+                </li>
+<li>
+                    The right to lodge a complaint with a relevant
+                    data protection authority.
+                </li>
+</ul>
+<p>
+                Since the application does not collect or transmit
+                personal information to us, we generally do not hold
+                personal information that can be retrieved or deleted
+                from our servers.
+            </p>
+</section><section id="policy-changes">
+<h2><span aria-hidden="true" class="section-number">09</span><span class="sr-only">9. </span>Changes to This Privacy Policy</h2>
+<p>
+                We may update this Privacy Policy when application
+                functionality or data handling practices change.
+            </p>
+<p>
+                Any updated version will be published alongside
+                the application or through the designated privacy
+                policy webpage.
+            </p>
+</section><section id="contact">
+<h2><span aria-hidden="true" class="section-number">10</span><span class="sr-only">10. </span>Contact Information</h2>
+<p>
+                For questions, concerns, or requests regarding
+                this Privacy Policy, please contact:
+            </p>
+<div class="contact">
+<p>
+<strong>Developer:</strong>
+                    Lokesh Anudeep Bheemaneni
+                </p>
+<p>
+<strong>Website:</strong>
+<a href="https://www.lokeshanudeep.in">
+                        www.lokeshanudeep.in
+                    </a>
+</p>
+<p>
+<strong>Application:</strong>
+                    My Battery Health
+                </p>
+</div>
+<p class="acknowledgement">
+                By installing and using the application, you acknowledge
+                that you have read this Privacy Policy.
+            </p>
+</section>
+        </main>
+    </div>
+    <footer>
+        <span>My Battery Health &middot; Lokesh Anudeep Bheemaneni</span>
+        <a href="#top">Back to top &uarr;</a>
+    </footer>
+</div>
+</body>
+</html>
